@@ -71,5 +71,4 @@ Import `postman/Lost_and_Found.postman_collection.json`, keep `baseUrl` as `http
 5. After the first deploy, run `npm run seed` once locally with `MONGO_URI` pointing to the Atlas database.
 6. Note: free hosting has an ephemeral disk, so uploaded images may disappear on redeploy. Seed data and listings are stored in MongoDB and persist.
 
-## AI-use disclosure
-[Describe honestly which tool(s) you used, for what, and what you modified yourself.]
+
