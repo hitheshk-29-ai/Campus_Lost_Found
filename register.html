@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register - Campus Lost &amp; Found</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Campus <span>Lost &amp; Found</span></a><nav id="nav" aria-label="Main"></nav></header>
+<main class="narrow">
+<h1>Create an account</h1>
+<form id="registerForm" class="panel" novalidate>
+  <div class="field"><label for="name">Full name</label><input id="name" name="name" required minlength="2" maxlength="60" autocomplete="name"></div>
+  <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+  <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" required minlength="8" autocomplete="new-password"><span class="meta">At least 8 characters, with letters and a number.</span></div>
+  <p class="err" id="err" role="alert"></p>
+  <button class="btn" type="submit">Register</button>
+  <p class="meta">Already registered? <a href="/login.html">Log in</a></p>
+</form>
+</main>
+<footer>Sai University &middot; School of Computing and Data Science</footer>
+<script type="module" src="/js/auth.js"></script>
+</body>
+</html>

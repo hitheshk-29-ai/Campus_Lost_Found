@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Lost &amp; Found - Sai University</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Campus <span>Lost &amp; Found</span></a><nav id="nav" aria-label="Main"></nav></header>
+<main>
+  <section class="hero">
+    <h1>Lost something on campus? Found something?</h1>
+    <p>Search what has been reported, or add your own listing.</p>
+    <form id="filters" class="filters" role="search" aria-label="Search listings">
+      <div class="wide"><label for="q">Keyword</label><input id="q" name="q" type="search" placeholder="e.g. earbuds, ID card, keys"></div>
+      <div><label for="type">Listing type</label><select id="type" name="type"><option value="">Lost and found</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+      <div><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option></select></div>
+      <div><label for="location">Location</label><input id="location" name="location" placeholder="e.g. Library"></div>
+      <div><label for="sort">Sort by</label><select id="sort" name="sort"><option value="newest">Recently reported</option><option value="oldest">Oldest reported</option><option value="date_new">Date lost/found: latest</option><option value="date_old">Date lost/found: earliest</option></select></div>
+    </form>
+  </section>
+  <p id="count" class="meta" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p style="text-align:center"><button id="more" class="btn" hidden>Show more</button></p>
+</main>
+<footer>Sai University &middot; School of Computing and Data Science</footer>
+<script type="module" src="/js/home.js"></script>
+</body>
+</html>
